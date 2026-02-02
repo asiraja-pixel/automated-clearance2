@@ -1,0 +1,1 @@
+ALTER TABLE clearance_details RENAME COLUMN "departmentName" TO department_name;

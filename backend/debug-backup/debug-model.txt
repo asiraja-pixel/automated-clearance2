@@ -1,0 +1,3 @@
+﻿// Add this after database connection in server.js
+console.log(' DEBUG - ClearanceRequest model attributes:');
+console.log(JSON.stringify(require('./src/models/ClearanceRequest').rawAttributes, null, 2));
